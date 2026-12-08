@@ -1,0 +1,24 @@
+{
+  "name": "geo-drill",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "地学题场 — 知识题库、操作盲盒与导入式挖空练习",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174",
+    "build": "tsc --noEmit -p tsconfig.json && vite build",
+    "build:single": "tsc --noEmit -p tsconfig.json && vite build && node scripts/build-single.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "4.10.38",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.2",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.3"
+  }
+}
